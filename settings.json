@@ -1,0 +1,8 @@
+{
+    "window.autoDetectColorScheme": true,
+    "terminal.integrated.mouseWheelScrollSensitivity": 3,
+    "terminal.integrated.gpuAcceleration": "off",
+    "terminal.integrated.fontFamily": "'Cascadia Code', 'Microsoft YaHei UI', 'Sarasa Mono SC', monospace",
+    "terminal.integrated.lineHeight": 1.3,
+    "terminal.integrated.smoothScrolling": false
+}
